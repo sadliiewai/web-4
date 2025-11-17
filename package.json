@@ -1,0 +1,22 @@
+{
+    "name": "telegram_bot",
+    "version": "1.0.0",
+    "description": "",
+    "type": "module",
+    "main": "index.mjs",
+    "scripts": {
+        "start": "node index.mjs",
+        "dev": "nodemon index.mjs",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "dotenv": "^17.2.3",
+        "mathjs": "^15.1.0",
+        "node-fetch": "^3.3.2",
+        "node-telegram-bot-api": "^0.66.0",
+        "nodemon": "^3.1.11"
+    }
+}
